@@ -1,0 +1,4 @@
+/db/github_scraper.sqlite3
+/.env
+/.DS_Store
+/vendor/bundle
